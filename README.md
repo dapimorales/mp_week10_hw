@@ -99,5 +99,5 @@ dan contoh request ada di `API_Postman_Collection.json`.
 ## Dokumentasi Pengujian Notifikasi
 | Web Admin (Kirim Notifikasi) | Hasil Notifikasi Masuk |
 | :---: | :---: |
-| <img src="screenshots/1.jpeg" alt="Web Admin Kirim Notifikasi" width="360" /> | <img src="screenshots/2.jpeg" alt="Hasil Notifikasi Masuk" width="360" /> |
+| <img src="screenshots/1.png" alt="Web Admin Kirim Notifikasi" width="360" /> | <img src="screenshots/2.png" alt="Hasil Notifikasi Masuk" width="360" /> |
 | Pengiriman notifikasi dari dashboard web admin ke target pengguna / FCM. | Tampilan notifikasi yang berhasil diterima pada perangkat / aplikasi. |
